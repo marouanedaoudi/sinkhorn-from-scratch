@@ -8,11 +8,11 @@ This repository is my preparation for a research internship on optimal transport
 
 | # | Notebook | Topic | Status |
 |---|----------|-------|--------|
-| 1 | `01_exact_ot.ipynb` | Discrete OT as a linear program, transport plans, Wasserstein distance | ⬜ |
-| 2 | `02_sinkhorn.ipynb` | Entropic OT, log-domain Sinkhorn iterations, effect of $\lambda$ on the plan | ⬜ |
-| 3 | `03_dual_potentials.ipynb` | Recovering the dual potentials $(f_\lambda, g_\lambda)$ and how their regularity changes with $\lambda$ | ⬜ |
-| 4 | `04_sinkhorn_divergence.ipynb` | Debiased Sinkhorn divergence $S_\lambda$: interpolation between Wasserstein ($\lambda \to 0$) and MMD ($\lambda \to \infty$) | ⬜ |
-| 5 | `05_noisy_gradient_flow.ipynb` | Toy gradient flow driven by $\nabla g_\lambda$, with gradient clipping and Gaussian noise: which $\lambda$ works best? | ⬜ |
+| 1 | `01_exact_ot.ipynb` | Discrete OT as a linear program, transport plans, Wasserstein distance | Done |
+| 2 | `02_sinkhorn.ipynb` | Entropic OT, log-domain Sinkhorn iterations, effect of $\lambda$ on the plan | Planned |
+| 3 | `03_dual_potentials.ipynb` | Recovering the dual potentials $(f_\lambda, g_\lambda)$ and how their regularity changes with $\lambda$ | Planned |
+| 4 | `04_sinkhorn_divergence.ipynb` | Debiased Sinkhorn divergence $S_\lambda$: interpolation between Wasserstein ($\lambda \to 0$) and MMD ($\lambda \to \infty$) | Planned |
+| 5 | `05_noisy_gradient_flow.ipynb` | Toy gradient flow driven by $\nabla g_\lambda$, with gradient clipping and Gaussian noise: which $\lambda$ works best? | Planned |
 
 ## Structure
 
